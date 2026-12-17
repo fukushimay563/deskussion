@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deskussions — Start a conversation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">DESKUSSIONS</p>
+    <h1>Better conversations start here.</h1>
+    <p class="intro">Choose a setting and get a question to spark the conversation.</p>
+
+    <form id="topic-form">
+      <label for="category">Conversation setting</label>
+      <select id="category" name="category">
+        <option value="party">Party & social</option>
+        <option value="professional">Professional</option>
+      </select>
+      <button type="submit">Generate a topic</button>
+    </form>
+
+    <section class="topic-card" aria-live="polite">
+      <p class="eyebrow">YOUR TOPIC</p>
+      <p id="topic">Your next conversation starter will appear here.</p>
+      <button id="another-topic" class="secondary" type="button">Another topic</button>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
